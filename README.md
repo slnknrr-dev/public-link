@@ -20,6 +20,7 @@ Names: a-z, 0-9, ".", "_", "-", starting with a letter or a digit; each one once
 
 - [personal-site](https://slnknrr.xyz/) ([website](https://slnknrr.xyz/) [site](https://slnknrr.xyz/) [homepage](https://slnknrr.xyz/) [slnknrr.xyz](https://slnknrr.xyz/)) - the personal site of Yury Slinkin; a path after `#/` opens that page of the site
 - [resume.pdf](https://drive.google.com/file/d/1PYAvZ0twQUvnfgZW5KetF57qflWR2yca/view?usp=sharing) - the resume of Yury Slinkin, one page as a PDF
+- [upwork](https://www.upwork.com/freelancers/~0194f559f30cfcdf62) - the freelancer profile of Yury Slinkin on Upwork
 
 ## On GitHub
 
